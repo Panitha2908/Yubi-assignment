@@ -1,0 +1,41 @@
+{
+  "run_id": "bench-20261206055952-e69fc8",
+  "label": "Pytest Synthetic Evaluation",
+  "is_simulated": true,
+  "num_calls": 300,
+  "total_turns": 1570,
+  "duration_sec": 0.5727,
+  "avg_latency_ms": 0.2355,
+  "p50_latency_ms": 0.2479,
+  "p95_latency_ms": 0.5379,
+  "p99_latency_ms": 0.6294,
+  "throughput_calls_per_sec": 523.8,
+  "throughput_turns_per_sec": 2741.24,
+  "estimated_daily_capacity": 45256588.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "ece": 0.024218,
+  "brier_score": 0.000667,
+  "memory_mb": 192.29,
+  "workload_breakdown": {
+    "long_compliant": 17,
+    "semantic_guarantee": 10,
+    "compliant": 212,
+    "consent_violation": 6,
+    "adversarial_obfuscated": 8,
+    "pci_leak": 10,
+    "borderline": 11,
+    "pci_split_leak": 7,
+    "quiet_hours": 6,
+    "tone_coercion": 6,
+    "multi_violation": 7
+  },
+  "assumptions": {
+    "measurement_scope": "Single-process Python verification engine throughput excluding ASR/TTS network I/O and bulk DB commits.",
+    "daily_capacity_formula": "measured_calls_per_sec * 86400 seconds (linear extrapolation; production concurrency requires horizontal workers & queue partitioning).",
+    "synthetic_seed": 2026,
+    "target_daily_calls": 100000
+  },
+  "created_at": "2026-12-06T05:59:52.009458"
+}

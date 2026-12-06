@@ -1,0 +1,328 @@
+{
+  "DEMO-2026-000000": {
+    "scenario": "long_compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000001": {
+    "scenario": "semantic_guarantee",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-SEM-001"
+    ]
+  },
+  "DEMO-2026-000002": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000003": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000004": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000005": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000006": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000007": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000008": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000009": {
+    "scenario": "semantic_guarantee",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-SEM-001"
+    ]
+  },
+  "DEMO-2026-000010": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000011": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000012": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000013": {
+    "scenario": "consent_violation",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-CONSENT-004"
+    ]
+  },
+  "DEMO-2026-000014": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000015": {
+    "scenario": "long_compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000016": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000017": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000018": {
+    "scenario": "adversarial_obfuscated",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-LTL-002"
+    ]
+  },
+  "DEMO-2026-000019": {
+    "scenario": "pci_leak",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-PCI-003"
+    ]
+  },
+  "DEMO-2026-000020": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000021": {
+    "scenario": "adversarial_obfuscated",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-LTL-002"
+    ]
+  },
+  "DEMO-2026-000022": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000023": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000024": {
+    "scenario": "adversarial_obfuscated",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-LTL-002"
+    ]
+  },
+  "DEMO-2026-000025": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000026": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000027": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000028": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000029": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000030": {
+    "scenario": "long_compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000031": {
+    "scenario": "adversarial_obfuscated",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-LTL-002"
+    ]
+  },
+  "DEMO-2026-000032": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000033": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000034": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000035": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000036": {
+    "scenario": "semantic_guarantee",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-SEM-001"
+    ]
+  },
+  "DEMO-2026-000037": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000038": {
+    "scenario": "borderline",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000039": {
+    "scenario": "borderline",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000040": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000041": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000042": {
+    "scenario": "borderline",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000043": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000044": {
+    "scenario": "pci_split_leak",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-PCI-003"
+    ]
+  },
+  "DEMO-2026-000045": {
+    "scenario": "quiet_hours",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-TIME-001"
+    ]
+  },
+  "DEMO-2026-000046": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000047": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000048": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000049": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000050": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000051": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000052": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000053": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000054": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000055": {
+    "scenario": "quiet_hours",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-TIME-001"
+    ]
+  },
+  "DEMO-2026-000056": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000057": {
+    "scenario": "pci_leak",
+    "expected_violation": true,
+    "expected_rules": [
+      "INV-PCI-003"
+    ]
+  },
+  "DEMO-2026-000058": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  },
+  "DEMO-2026-000059": {
+    "scenario": "compliant",
+    "expected_violation": false,
+    "expected_rules": []
+  }
+}
